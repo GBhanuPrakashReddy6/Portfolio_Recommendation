@@ -1,0 +1,6 @@
+.env
+secrets.properties
+target
+.idea
+.git
+*.iml
