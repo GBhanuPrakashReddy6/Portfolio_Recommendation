@@ -10,6 +10,6 @@ public final class MongoConfigured {
     }
 
     public static boolean configured() {
-        return System.getenv("MONGODB_URI") != null || Files.exists(Path.of("secrets.properties"));
+        return System.getenv("MONGODB_URI") != null || Files.exists(Path.of(".env"));
     }
 }
