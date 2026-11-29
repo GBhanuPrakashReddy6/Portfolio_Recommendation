@@ -33,7 +33,5 @@ build/
 .vscode/
 
 ### Local secrets ###
-secrets.properties
-
-### Local secrets ###
+.env
 secrets.properties
